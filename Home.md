@@ -1,9 +1,8 @@
 # Welcome to the ClusterShell Wiki
-<div style="float: right"><img src="http://cea-hpc.github.com/clustershell/images/wiki/cea_logo.png"></div>
 
 ClusterShell is an event-based Python library to execute commands on local or distant cluster nodes in parallel depending on the selected engine and worker mechanisms. The library provides advanced nodeset and [[NodeGroups]] handling methods. Its goal is to improve the administration of cluster by providing a lightweight but scalable API for developers. Also, [[clush]], [[clubak]] and [[nodeset]], three convenient command-line tools using the library are included.
 
-## Why you need ClusterShell
+## ![](http://cea-hpc.github.com/clustershell/images/wiki/presentation.png) Why you need ClusterShell
 
 ### Beyond shell scripts: easily write cluster-aware scripts in Python
 ClusterShell allows for running commands in parallel on very large Linux clusters using present remote shell facilities on your cluster like SSH. It is designed to easily write administrative scripts or applications for clusters. A very simple example of ClusterShell script speaks louder than words (also see [[NodeSet]], [[Task]]):
@@ -54,7 +53,7 @@ $ nodeset -r @oss @mds
 @lustre
 ```
 
-## Releases
+## ![](http://cea-hpc.github.com/clustershell/images/wiki/download.png) Releases
 
 * Stable version: 1.5.1
 * Development version: [milestone:2.0]
@@ -62,7 +61,7 @@ $ nodeset -r @oss @mds
 * Supported plateforms are RHEL5, RHEL6, Fedora 11-16 and Debian.
 * If you're stuck with Python 2.3 (RHEL4), you can still use version 1.1.
 
-## Download
+## ![](http://cea-hpc.github.com/clustershell/images/wiki/reload.png) Download
 
 ### Tarball
 
@@ -134,7 +133,7 @@ You can also check this Fedora "stable" download matrix (v1.5.1):
   * [natty](http://packages.ubuntu.com/natty/clustershell)
   * [oneiric](http://packages.ubuntu.com/oneiric/clustershell)
 
-## Documentation
+## ![](http://cea-hpc.github.com/clustershell/images/wiki/doc.png) Documentation
 
  * Online [Epydoc](http://epydoc.sourceforge.net/) html documentation for developers:
    * Version 1.4.3 (stable, Python2.4+)
@@ -155,7 +154,7 @@ You can also check this Fedora "stable" download matrix (v1.5.1):
  * [[EventHandler]]
 * Comparison with [[Pdsh]]
 
-## Contact/Contribute
+## ![](http://cea-hpc.github.com/clustershell/images/wiki/contribute.png) Contact/Contribute
 
 * [Bug reports](/cea-hpc/clustershell/issues): to report bugs, login with your github account and use [New Issue link](/cea-hpc/clustershell/issues/new)
 * Contact us through clustershell-devel@lists.sourceforge.net ([subscribe to it](https://lists.sourceforge.net/lists/listinfo/clustershell-devel))
