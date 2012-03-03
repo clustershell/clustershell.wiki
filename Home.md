@@ -1,4 +1,5 @@
 # Welcome to the ClusterShell Wiki
+<div style="float: right"><img src="http://cea-hpc.github.com/clustershell/images/wiki/cea_logo.png"></div>
 
 ClusterShell is an event-based Python library to execute commands on local or distant cluster nodes in parallel depending on the selected engine and worker mechanisms. The library provides advanced nodeset and [[NodeGroups]] handling methods. Its goal is to improve the administration of cluster by providing a lightweight but scalable API for developers. Also, [[clush]], [[clubak]] and [[nodeset]], three convenient command-line tools using the library are included.
 
