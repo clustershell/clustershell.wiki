@@ -160,7 +160,7 @@ $ nodeset -r node[2-9]
 @mds,@oss
 ```
 
-### Through the library API
+### <a name="api">Through the library API</a>
 
 #### NodeSet
 
