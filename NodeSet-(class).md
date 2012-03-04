@@ -2,9 +2,9 @@
 
 ## Presentation
 
-``NodeSet`` is a kind of set of indexed node names. It's a convenient way to deal with cluster nodes and ease their administration. ``NodeSet`` is implemented with the help of another ClusterShell public class named [[RangeSet||RangeSet-(class)]] which implements the numeric ranges lists methods.
+`NodeSet` is a kind of set of indexed node names. It's a convenient way to deal with cluster nodes and ease their administration. `NodeSet` is implemented with the help of another ClusterShell public class named [[RangeSet||RangeSet-(class)]] which implements the numeric ranges lists methods.
 
-The ClusterShell library also provides a [[nodeset]] command which allows users to use most of the ``NodeSet`` class features directly from the command line.
+The ClusterShell library also provides a [[nodeset]] command which allows users to use most of the `NodeSet` class features directly from the command line.
 
 ## Class API documentation
 
@@ -15,7 +15,7 @@ $ pydoc ClusterShell.NodeSet.NodeSet
 
 ## Class features
 
-This section introduces some features of the ``NodeSet`` class. Please note that the ``NodeSet`` class is largely inspired from the standard Python Set class.
+This section introduces some features of the `NodeSet` class. Please note that the `NodeSet` class is largely inspired from the standard Python Set class.
 
 ### Contructors
 
@@ -59,7 +59,7 @@ nodeset1[2:4]   # returns NodeSet("node[12-13]")
 
 ### Size
 
-To get the size of a ``NodeSet``, ie. the number of nodes in it, use the standard ``len()`` method:
+To get the size of a ``NodeSet``, ie. the number of nodes in it, use the standard `len()` method:
 ```python
 len(nodeset1)
 ```
@@ -117,11 +117,11 @@ nodeset1 ^= nodeset2                           # same using the ^= Python 2.5 op
 
 ## NodeSet String Parsing Engine
 
-The ``NodeSet`` class is associated with a string parsing engine (``ParsingEngine``) used to parse the string arguments of the ``NodeSet`` class constructor and methods, but also which can use an optional resolver object (that is able to resolve, for instance, external node groups).
+The `NodeSet` class is associated with a string parsing engine (`ParsingEngine`) used to parse the string arguments of the `NodeSet` class constructor and methods, but also which can use an optional resolver object (that is able to resolve, for instance, external node groups).
 
 ### Extended string pattern
 
-The default string parsing engine of ``NodeSet`` is able to understand an extended string pattern, which adds support for union (special character ","), difference ("!"), intersection ("&") and symmetric difference ("^") operations. String patterns are read from left to right, by proceeding any character operators accordinately.
+The default string parsing engine of `NodeSet` is able to understand an extended string pattern, which adds support for union (special character ","), difference ("!"), intersection ("&") and symmetric difference ("^") operations. String patterns are read from left to right, by proceeding any character operators accordinately.
 
 Extended string pattern usage examples:
 ```python
