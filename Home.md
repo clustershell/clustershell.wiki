@@ -5,7 +5,7 @@ ClusterShell is an event-based Python library to execute commands on local or di
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/presentation.png) Why you need ClusterShell
 
 ### Beyond shell scripts: easily write cluster-aware scripts in Python
-ClusterShell allows for running commands in parallel on very large Linux clusters using present remote shell facilities on your cluster like SSH. It is designed to easily write administrative scripts or applications for clusters. A very simple example of ClusterShell script speaks louder than words (also see [NodeSet](NodeSet-%28class%29), [Task](Task-%28class%29)):
+ClusterShell allows for running commands in parallel on very large Linux clusters using present remote shell facilities on your cluster like SSH. It is designed to easily write administrative scripts or applications for clusters. A very simple example of ClusterShell script speaks louder than words (also see [[NodeSet|NodeSet-(class)]], [Task](Task-%28class%29)):
 ```python
 from ClusterShell.Task import task_self, NodeSet
 
@@ -34,7 +34,7 @@ $ clush -b -r -w callisto[32-157] uname -r
 ```
 
 ### Improve your admin life with node groups
-The library defines a node groups syntax (through the [NodeSet](NodeSet-%28class%29) class) and allows you to bind several group sources to your ClusterShell-ready applications. The [[nodeset]] command allows you to easily compute node-set operations from the shell:
+The library defines a node groups syntax (through the [[NodeSet|NodeSet-(class)]] class) and allows you to bind several group sources to your ClusterShell-ready applications. The [[nodeset]] command allows you to easily compute node-set operations from the shell:
 ```bash
 $ nodeset -f donut[1-9] -x donut[2,5]
 donut[1,3-4,6-9]
@@ -148,10 +148,10 @@ You can also check this Fedora "stable" download matrix (v1.5.1):
 * General
  * [[NodeGroups]]
 * Libray
- * [NodeSet](NodeSet-%28class%29)
- * [RangeSet](RangeSet-%28class%29)
- * [Task](Task-%28class%29)
- * [EventHandler](EventHandler-%28class%29)
+ * [[NodeSet|NodeSet-(class)]]
+ * [[RangeSet|RangeSet-(class)]]
+ * [[Task|Task-(class)]]
+ * [[EventHandler|EventHandler-(class)]]
 * Comparison with [[Pdsh]]
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/contribute.png) Contact/Contribute
