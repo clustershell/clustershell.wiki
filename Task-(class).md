@@ -12,7 +12,6 @@ A ClusterShell's ``Task`` is bound to a specific execution thread. The ``Task`` 
 
 ### Getting a task
 For single-threaded applications, a ``Task`` is a simple singleton which instance is available through the ``task_self()`` function. The ``task_self()`` function is available at the module ``Task`` root:
-
 ```python
 from ClusterShell.Task import task_self
 
