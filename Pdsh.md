@@ -133,4 +133,4 @@ As you can see, ClusterShell outperforms `pdsh` mostly all the time. As soon as 
 
 There is a very little overhead due to Python interpretor that become insignificant when you are running real commands. Moreover Python language helps a lot in doing easy developing of ClusterShell where raw C could be really a pain.
 
-[](http://cea-hpc.github.com/clustershell/images/wiki/pdsh_clush_15.png)
+[[http://cea-hpc.github.com/clustershell/images/wiki/pdsh_clush_15.png]]
