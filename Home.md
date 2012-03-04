@@ -5,7 +5,7 @@ ClusterShell is an event-based Python library to execute commands on local or di
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/presentation.png) Why you need ClusterShell
 
 ### Beyond shell scripts: easily write cluster-aware scripts in Python
-ClusterShell allows for running commands in parallel on very large Linux clusters using present remote shell facilities on your cluster like SSH. It is designed to easily write administrative scripts or applications for clusters. A very simple example of ClusterShell script speaks louder than words (also see [[NodeSet|NodeSet-(class)]], [[Task|Task-(class)]]:
+ClusterShell allows for running commands in parallel on very large Linux clusters using present remote shell facilities on your cluster like SSH. It is designed to easily write administrative scripts or applications for clusters. A very simple example of ClusterShell script speaks louder than words (also see [[NodeSet|NodeSet-(class)]], [[Task|Task-(class)]]):
 ```python
 from ClusterShell.Task import task_self, NodeSet
 
