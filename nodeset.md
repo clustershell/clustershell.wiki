@@ -41,6 +41,8 @@ Options:
     -S SEPARATOR, --separator=SEPARATOR
                         separator string to use when expanding nodesets
                         (default: ' ')
+    -I SLICE_RANGESET, --slice=SLICE_RANGESET
+                        return sliced off result
     --split=MAXSPLIT    split result into a number of subsets
 
 ```
@@ -107,5 +109,14 @@ $ nodeset -c nova[75-117]
 $ nodeset -c nova[118-159]
 42
 ```
+### Slicing node sets (--slice / -I)
+```bash
+$ nodeset -f -I 0 nova[10-14]
+nova10
+$ nodeset -f -I 1,3-4 nova[10-14]
+nova[11,13-14]
+$ nodeset -f -I 0-4/2 nova[10-14]
+nova[10,12,14]
+$ nodeset -f -I 0-4/2 --autostep=2 nova[10-14]
+nova[10-14/2]
 
-_TODO: slice_
