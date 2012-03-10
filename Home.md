@@ -88,6 +88,7 @@ $ nodeset -r @oss @mds
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/contribute.png) Contact/Contribute
 
 * [Bug reports](/cea-hpc/clustershell/issues): to report bugs, login with your github account and use [New Issue link](/cea-hpc/clustershell/issues/new)
+* [[Contributors|Thanks]]
 * Contact us through clustershell-devel@lists.sourceforge.net ([subscribe to it](https://lists.sourceforge.net/lists/listinfo/clustershell-devel))
 * Support us by telling [Ohloh](http://www.ohloh.net/p/clustershell) you like it. :)
 * [/.](http://slashdot.org/journal/266980/A-Quick-Look-on-ClusterShell)
