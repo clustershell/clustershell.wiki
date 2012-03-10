@@ -1,11 +1,11 @@
 # Welcome to the ClusterShell Wiki
 
-ClusterShell is an event-based Python library to execute commands on local or distant cluster nodes in parallel depending on the selected engine and worker mechanisms. The library provides advanced nodeset and [[NodeGroups]] handling methods. Its goal is to improve the administration of cluster by providing a lightweight but scalable API for developers. Also, [[clush]], [[clubak]] and [[nodeset]], three convenient command-line tools using the library are included.
+ClusterShell is an event-based Python library to execute commands on local or distant cluster nodes in parallel depending on the selected engine and worker mechanisms. The library provides advanced node sets and [[node groups|NodeGroups]] handling methods. Its goal is to improve the administration of cluster by providing a lightweight but scalable API for developers. Also, [[clush]], [[clubak]] and [[nodeset]], three convenient command-line tools using the library are included.
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/presentation.png) Why you need ClusterShell
 
-### Beyond shell scripts: easily write cluster-aware scripts in Python
-ClusterShell allows for running commands in parallel on very large Linux clusters using present remote shell facilities on your cluster like SSH. It is designed to easily write administrative scripts or applications for clusters. A very simple example of ClusterShell script speaks louder than words (also see [[NodeSet|NodeSet-(class)]], [[Task|Task-(class)]]):
+### Write cluster-aware scripts in Python
+ClusterShell allows for running commands in parallel on very large Linux clusters using present remote shell facilities on your cluster like SSH. Beyond traditional shell scripts, it is designed to easily write administrative scripts or applications for clusters in Python. A very simple example of ClusterShell script speaks louder than words (also see [[NodeSet|NodeSet-(class)]], [[Task|Task-(class)]]):
 ```python
 from ClusterShell.Task import task_self, NodeSet
 
@@ -56,82 +56,13 @@ $ nodeset -r @oss @mds
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/download.png) Releases
 
 * Stable version: 1.5.1
-* Development version: [milestone:2.0]
-* Deprecated versions: 1.0, 1.1, 1.2 ([milestone:1.2 milestone notes]), 1.3.3 ([milestone:1.3 milestone notes]), 1.4.3 ([milestone:1.4.3], [milestone:1.4.2], [milestone:1.4.1], [milestone:1.4] milestone notes)
-* Supported plateforms are RHEL5, RHEL6, Fedora 11-16 and Debian.
-* If you're stuck with Python 2.3 (RHEL4), you can still use version 1.1.
+* Development version: [1.6](https://github.com/cea-hpc/clustershell/issues?milestone=12&state=open)
+* Supported plateforms are RHEL5, RHEL6, Fedora 11-16, Debian, Ubuntu and Arch Linux.
+* If you're stuck with Python 2.3 (RHEL4), you can still use version [1.1](http://sourceforge.net/projects/clustershell/files/clustershell/1.1/).
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/reload.png) Download
 
-### Tarball
-
-* [Download latest version from Sourceforge](http://sourceforge.net/projects/clustershell/files/)
-* [Alternate download from pypi.python.org](http://pypi.python.org/pypi/ClusterShell)
-
-### Fedora, RedHat and CentOS RPMS
-
-Two ClusterShell RPM packages are available:
-
-* ``clustershell.noarch`` owns the tools and library
-* ``vim-clustershell.noarch`` is an optional RPM which adds VIM syntax files for ClusterShell configuration files.
-
-#### From Sourceforge
-Latest ClusterShell release RPMS are available on Sourceforge:
-
-* [Download latest version from Sourceforge](http://sourceforge.net/projects/clustershell/files/)
-
-#### Fedora/EPEL repositories
-ClusterShell is part of [Fedora Linux](http://fedoraproject.org/). ''Yum'' makes it easy to get it:
-```bash
-$ yum install clustershell vim-clustershell
-```
-
-You can also check this Fedora "stable" download matrix (v1.5.1):
-
-<table>
-    <tr>
-        <td>Fedora 15</td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/15/x86_64/clustershell-1.5.1-1.fc15.noarch.rpm">RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/15/x86_64/vim-clustershell-1.5.1-1.fc15.noarch.rpm">VIM syntax files RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/15/SRPMS/clustershell-1.5.1-1.fc15.src.rpm">Source RPM</a></td>
-    </tr>
-    <tr>
-        <td>Fedora 14</td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/14/x86_64/clustershell-1.5.1-1.fc14.noarch.rpm">RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/14/x86_64/vim-clustershell-1.5.1-1.fc14.noarch.rpm">VIM syntax files RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/14/SRPMS/clustershell-1.5.1-1.fc14.src.rpm">Source RPM</a></td>
-    </tr>
-    <tr>
-        <td>Fedora 13</td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/testing/13/x86_64/clustershell-1.5.1-1.fc13.noarch.rpm">RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/testing/13/x86_64/vim-clustershell-1.5.1-1.fc13.noarch.rpm">VIM syntax files RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/fedora/linux/updates/testing/13/SRPMS/clustershell-1.5.1-1.fc13.src.rpm">Source RPM</a></td>
-    </tr>
-    <tr>
-        <td>EPEL 6</td>
-        <td><a href="http://download.fedora.redhat.com/pub/epel/6/x86_64/repoview/clustershell.html">RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/epel/6/x86_64/repoview/vim-clustershell.html">VIM syntax files RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/epel/6/SRPMS/repoview/clustershell.html">Source RPM</a></td>
-    </tr>
-    <tr>
-        <td>EPEL 5</td>
-        <td><a href="http://download.fedora.redhat.com/pub/epel/5/x86_64/repoview/clustershell.html">RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/epel/5/x86_64/repoview/vim-clustershell.html ">VIM syntax files RPM</a></td>
-        <td><a href="http://download.fedora.redhat.com/pub/epel/5/SRPMS/repoview/clustershell.html">Source RPM</a></td>
-    </tr>
-</table>
-
-#### Debian
-
-* Packages for Debian are also available. Check [[http://packages.debian.org/clustershell]] to see which version is available for each Debian release. Currently, packages are available for, at least:
- * [wheezy](http://packages.debian.org/wheezy/clustershell) _(Testing)_
- * [sid](http://packages.debian.org/sid/clustershell) _(Unstable)_
-
-#### Ubuntu
-
-* Packages for Ubuntu are available on _universe_ repository. Check [[http://packages.ubuntu.com/clustershell]].
-  * [natty](http://packages.ubuntu.com/natty/clustershell)
-  * [oneiric](http://packages.ubuntu.com/oneiric/clustershell)
+* [[Get ClusterShell|GetClusterShell]]
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/doc.png) Documentation
 
