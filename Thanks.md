@@ -14,4 +14,5 @@
 * Matthieu Hautreux
 * Thomas Leibovici
 * Patrice Lucas
+* Kilian Cavalotti
 * ...and all ClusterShell users who gave useful feedback and suggestions!
