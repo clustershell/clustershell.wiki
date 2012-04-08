@@ -6,6 +6,7 @@ ClusterShell is an event-based Python library to execute commands on local or di
 
 ### Write cluster-aware scripts in Python
 ClusterShell allows for running commands in parallel on very large Linux clusters using present remote shell facilities on your cluster like SSH. Beyond traditional shell scripts, it is designed to easily write administrative scripts or applications for clusters in Python. A very simple example of ClusterShell script speaks louder than words (also see [[NodeSet|NodeSet-(class)]], [[Task|Task-(class)]]):
+
 ```python
 from ClusterShell.Task import task_self, NodeSet
 
@@ -18,6 +19,7 @@ for output, nodes in task.iter_buffers():
 
 ### Use the best parallel shell tool
 ClusterShell comes with a full-featured command line ([[clush]]) for sending cluster commands and gathering output data. Some very simple examples follow:
+
 ```bash
 $ clush -b -w callisto[32-157] uname -r
 ---------------
@@ -25,6 +27,7 @@ callisto[32-157]
 ---------------
 2.6.18-164.11.1.el5
 ```
+
 ```bash
 $ clush -b -r -w callisto[32-157] uname -r
 ---------------
@@ -35,6 +38,7 @@ $ clush -b -r -w callisto[32-157] uname -r
 
 ### Improve your admin life with node groups
 The library defines a node groups syntax (through the [[NodeSet|NodeSet-(class)]] class) and allows you to bind several group sources to your ClusterShell-ready applications. The [[nodeset]] command allows you to easily compute node-set operations from the shell:
+
 ```bash
 $ nodeset -f donut[1-9] -x donut[2,5]
 donut[1,3-4,6-9]
@@ -45,6 +49,7 @@ pizza2 pizza4 pizza6 pizza8 pizza10 pizza12 pizza14 pizza16 pizza18 pizza20 pizz
 $ for node in $(nodeset -e pizza[2-640]); do something_with $node; done
 ```
 ...and NodeGroups too:
+
 ```bash
 $ nodeset -f @oss @mds
 callisto[4-24]
@@ -55,8 +60,8 @@ $ nodeset -r @oss @mds
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/download.png) Releases
 
-* Stable version: 1.5.1
-* Development version: [1.6](https://github.com/cea-hpc/clustershell/issues?milestone=12&state=open)
+* Stable version: [2.0](https://github.com/cea-hpc/clustershell/issues?milestone=12&state=closed)
+* Development version: [2.0](https://github.com/cea-hpc/clustershell/issues?milestone=13&state=open)
 * Supported plateforms are RHEL5, RHEL6, Fedora 11-16, Debian, Ubuntu and Arch Linux.
 * If you're stuck with Python 2.3 (RHEL4), you can still use version [1.1](http://sourceforge.net/projects/clustershell/files/clustershell/1.1/).
 
