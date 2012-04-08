@@ -1,5 +1,7 @@
 # User and Programming Guide
 
-The first ClusterShell's User and Programming Guide PDF document is under preparation and should be soon posted on this page.
+The first ClusterShell's User and Programming Guide PDF document (for version 1.6) is available at the following link:
 
-For now, you can request a preview copy [here](mailto:stephane.thiell@cea.fr).
+* [[https://github.com/downloads/cea-hpc/clustershell/ClusterShell_UserGuide_EN_1.6.pdf]]
+
+If you see something wrong in this document, or if you have any suggestions, please don't hesitate to open a ticket [[here|https://github.com/cea-hpc/clustershell/issues/new]] and tag it with the **Doc** label.
