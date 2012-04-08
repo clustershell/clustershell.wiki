@@ -60,7 +60,7 @@ $ nodeset -r @oss @mds
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/download.png) Releases
 
-* Stable version: [2.0](https://github.com/cea-hpc/clustershell/issues?milestone=12&state=closed)
+* Stable version: [1.6](https://github.com/cea-hpc/clustershell/issues?milestone=12&state=closed)
 * Development version: [2.0](https://github.com/cea-hpc/clustershell/issues?milestone=13&state=open)
 * Supported plateforms are RHEL5, RHEL6, Fedora 11-16, Debian, Ubuntu and Arch Linux.
 * If you're stuck with Python 2.3 (RHEL4), you can still use version [1.1](http://sourceforge.net/projects/clustershell/files/clustershell/1.1/).
