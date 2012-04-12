@@ -72,7 +72,7 @@ $ nodeset -r @oss @mds
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/doc.png) Documentation
 
  * Online [Epydoc](http://epydoc.sourceforge.net/) html documentation for developers:
-   * Version 1.4.3 (stable, Python2.4+)
+   * Version 1.6 (stable, Python2.4+)
      * [[http://packages.python.org/ClusterShell]]
    * Old versions:
      * [Version 1.3 (stable, Python2.4+)](http://clustershell.sourceforge.net/csdoc-1.3/) ([milestone:1.3 milestone notes])
