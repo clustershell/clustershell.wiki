@@ -75,7 +75,7 @@ $ nodeset -r @oss @mds
    * Version 1.6 (stable, Python2.4+)
      * [[http://packages.python.org/ClusterShell]]
    * Old versions:
-     * [Version 1.3 (stable, Python2.4+)](http://clustershell.sourceforge.net/csdoc-1.3/) ([milestone:1.3 milestone notes])
+     * [Version 1.3 (stable, Python2.4+)](http://clustershell.sourceforge.net/csdoc-1.3/)
      * [Version 1.1 (stable, Python2.3)](http://clustershell.sourceforge.net/csdoc-1.1/)
  * [Class diagram for version 1.1](http://clustershell.sourceforge.net/CS11design.png)
  * [ClusterShell Quick Overview slides (June 2011, v1.4/1.5)](http://cea-hpc.github.com/clustershell/wiki/ClusterShell_overview_June2011.pdf)
