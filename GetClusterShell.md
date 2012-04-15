@@ -36,7 +36,9 @@ Packages for Ubuntu are available on _universe_ repository. Check [[http://packa
 
 ## Arch Linux
 
-* http://aur.archlinux.org/packages.php?ID=53476
+Packages for Arch Linux are available in Arch User Repository (AUR):
+
+* [[http://aur.archlinux.org/packages.php?ID=53476]]
 
 ## Tarballs
 
