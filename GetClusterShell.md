@@ -40,6 +40,12 @@ Packages for Arch Linux are available in Arch User Repository (AUR):
 
 * [[http://aur.archlinux.org/packages.php?ID=53476]]
 
+## Gentoo
+
+Official Packages available in portage.
+
+* [package definition](http://packages.gentoo.org/package/app-admin/clustershell)
+
 ## Tarballs
 
 If ClusterShell is not packaged for your distribution, you can still install it from source using a tarball or a git archive.
