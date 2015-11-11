@@ -23,16 +23,15 @@ $ yum install clustershell vim-clustershell
 
 Packages for Debian are also available. Check [[http://packages.debian.org/clustershell]] to see which version is available for each Debian release. Currently, packages are available for, at least:
 
-* [squeeze-backports](http://packages.debian.org/squeeze-backports/clustershell) _(Squeeze-Backports)_
-* [wheezy](http://packages.debian.org/wheezy/clustershell) _(Testing)_
-* [sid](http://packages.debian.org/sid/clustershell) _(Unstable)_
+* [squeeze-backports](https://packages.debian.org/squeeze-backports/clustershell) _(Squeeze-Backports)_
+* [wheezy](https://packages.debian.org/wheezy/clustershell) _(oldstable)_
+* [jessy](https://packages.debian.org/jessie/clustershell) _(stable)_
+* [stretch](https://packages.debian.org/stretch/clustershell) _(testing)_
+* [sid](https://packages.debian.org/sid/clustershell) _(unstable)_
 
 ## Ubuntu
 
 Packages for Ubuntu are available on _universe_ repository. Check [[http://packages.ubuntu.com/clustershell]].
-
-* [natty](http://packages.ubuntu.com/natty/clustershell)
-* [oneiric](http://packages.ubuntu.com/oneiric/clustershell)
 
 ## Arch Linux
 
