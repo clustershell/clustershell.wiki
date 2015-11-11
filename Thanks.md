@@ -15,4 +15,5 @@
 * Thomas Leibovici
 * Patrice Lucas
 * Kilian Cavalotti
+* Dominique Martinet
 * ...and all ClusterShell users who gave useful feedback and suggestions!
