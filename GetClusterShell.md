@@ -14,7 +14,7 @@ $ yum install clustershell vim-clustershell
 ```
 
 ### CentOS/RHEL using EPEL
-ClusterShell is part of EPEL repository (EL5 and EL6). [Enable EPEL repository](http://fedoraproject.org/wiki/EPEL/FAQ#Using_EPEL), then `yum` makes it easy to get it:
+ClusterShell is part of EPEL repository (EL5, EL6 and EL7). [Enable EPEL repository](http://fedoraproject.org/wiki/EPEL/FAQ#Using_EPEL), then `yum` makes it easy to get it:
 ```bash
 $ yum install clustershell vim-clustershell
 ```
