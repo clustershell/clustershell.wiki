@@ -10,6 +10,7 @@ _Documentation has been moved to http://clustershell.readthedocs.org/_
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/reload.png) Download
 
+* https://github.com/cea-hpc/clustershell/releases/tag/v1.7
 * http://clustershell.readthedocs.org/en/latest/install.html#distribution
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/doc.png) Python API
