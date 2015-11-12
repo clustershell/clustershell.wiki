@@ -22,6 +22,7 @@ _Documentation has been moved to http://clustershell.readthedocs.org/_
 ### Extra pages
 
 * Comparison with [[Pdsh]]
+* [Paper PDF download](https://www.kernel.org/doc/ols/2012/ols2012-thiell.pdf): ClusterShell's [Tree mode](http://clustershell.readthedocs.org/en/latest/tools/clush.html#tree-mode) has been the subject of papers at the Ottawa Linux Symposium Conference in 2012 and at the PyHPC 2013 workshop in Denver, USA.
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/contribute.png) Contact/Contribute
 
