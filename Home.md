@@ -5,7 +5,7 @@ _Documentation has been moved to http://clustershell.readthedocs.org/_
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/download.png) Releases
 
-* Current maintenance version: [1.7.2](https://github.com/cea-hpc/clustershell/releases/tag/v1.7.2)
+* Current maintenance version: [1.7.3](https://github.com/cea-hpc/clustershell/releases/tag/v1.7.3)
 * Should work with any Linux distros with Python 2.4 to Python 2.7
 * ClusterShell packages are maintained for the following distros: RHEL5, RHEL6, RHEL7 (through EPEL), Fedora 22-24, Debian, Ubuntu, Arch Linux.
 
