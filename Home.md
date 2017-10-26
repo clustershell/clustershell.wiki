@@ -5,13 +5,13 @@ _Documentation has been moved to http://clustershell.readthedocs.org/_
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/download.png) Releases
 
-* Current maintenance version: [1.7.3](https://github.com/cea-hpc/clustershell/releases/tag/v1.7.3)
-* Should work with any Linux distros with Python 2.4 to Python 2.7
-* ClusterShell packages are maintained for the following distros: RHEL5, RHEL6, RHEL7 (through EPEL), Fedora 22-24, Debian, Ubuntu, Arch Linux.
+* Current maintenance version: [1.8](https://github.com/cea-hpc/clustershell/releases/tag/v1.8)
+* Should work with any Linux distros with Python 2.6+ or Python 3.4+
+* ClusterShell packages are maintained for the following distros: RHEL6, RHEL7 (through EPEL), Fedora 26-27, Debian, Ubuntu, Arch Linux.
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/reload.png) Download
 
-* https://github.com/cea-hpc/clustershell/releases/tag/v1.7
+* https://github.com/cea-hpc/clustershell/releases/tag/v1.8
 * http://clustershell.readthedocs.org/en/latest/install.html#distribution
 
 ## ![](http://cea-hpc.github.com/clustershell/images/wiki/doc.png) Python API
