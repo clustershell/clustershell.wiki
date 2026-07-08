@@ -36,7 +36,7 @@ Pdsh offers possibilities to add plugins to connect nodes or select them. Those 
 ClusterShell provides 3 ways to extend its features which can be simply shell commands or Python extensions.
 
 * [[NodeGroups]] provides an easy way to plug `clush` to any external node database.
-* Softwate used to connect to other nodes could be easily done implementing a new Python class.
+* Software used to connect to other nodes could be easily done implementing a new Python class.
 
 Most of `pdsh` plugin feature could be available with `clush`.
 
@@ -131,6 +131,6 @@ Some could say that as ClusterShell is a Python library, it should be slow.
 Here is a short benchmark comparing a `clush` command and `pdsh` command and compute the time they needed to run a simple command on a lot of nodes.
 As you can see, ClusterShell outperforms `pdsh` mostly all the time. As soon as more than 100 nodes are involved, ClusterShell is faster and scales better. The more nodes you add the larger the difference is.
 
-There is a very little overhead due to Python interpretor that become insignificant when you are running real commands. Moreover Python language helps a lot in doing easy developing of ClusterShell where raw C could be really a pain.
+There is a very little overhead due to Python interpreter that become insignificant when you are running real commands. Moreover Python language helps a lot in doing easy developing of ClusterShell where raw C could be really a pain.
 
-[[http://cea-hpc.github.com/clustershell/images/wiki/pdsh_clush_15.png]]
+[[https://clustershell.github.io/clustershell/images/wiki/pdsh_clush_15.png]]

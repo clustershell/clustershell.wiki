@@ -1,5 +1,7 @@
 # Contributors
 
+_See also the [Acknowledgments](https://clustershell.readthedocs.io/en/latest/acknowledgments.html) page on Read the Docs._
+
 ## Main contributors
 
 * Stéphane Thiell (lead developer, Fedora Linux maintainer)
